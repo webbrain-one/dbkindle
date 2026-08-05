@@ -63,6 +63,7 @@
         <dblatex_bin>
             <bin>dblatex</bin>
             <config>kindle</config>
+            <latex_options>--latex-option=use_pdfx</latex_options>
         </dblatex_bin>
     </latex_proc>
     <docbook_pdf_proc>latex_proc</docbook_pdf_proc>
